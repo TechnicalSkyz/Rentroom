@@ -1,0 +1,10 @@
+version: '3.8'
+
+services:
+  rentroom-frontend:
+    build: .
+    container_name: rentroom-web
+    restart: always
+    ports:
+      - "80:80"  # เข้าผ่าน http://localhost ได้เลย
+    # ถ้าต้องการแก้ port ให้เปลี่ยนเลขหน้า เช่น "4200:80" เข้าผ่าน http://localhost:4200
